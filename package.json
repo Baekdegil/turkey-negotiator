@@ -1,0 +1,1 @@
+{"description":"A dead-serious diplomatic agent for Thanksgiving leftovers, running on a Fly.io Sprite","license":"MIT","main":"server.js","name":"turkey-negotiator","scripts":{"start":"node server.js"},"version":"1.0.0"}
